@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gqube-sports-arena-seven.vercel.app/sitemap.xml
